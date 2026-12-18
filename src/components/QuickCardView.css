@@ -1,0 +1,76 @@
+.qcv-modal {
+  --border-radius: 16px 16px 0 0;
+}
+
+.qcv-header ion-toolbar {
+  --background: var(--eruditor-bg-primary);
+}
+
+.qcv-content {
+  --background: var(--eruditor-bg-primary);
+}
+
+.qcv-body {
+  padding: 20px 20px 32px;
+}
+
+.qcv-area-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.qcv-area-badge ion-icon {
+  font-size: 14px;
+}
+
+.qcv-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--eruditor-text-primary);
+  margin: 0 0 16px;
+  line-height: 1.3;
+}
+
+.qcv-description {
+  font-size: 14px;
+  color: var(--eruditor-text-secondary);
+  line-height: 1.6;
+  margin: 0 0 16px;
+  white-space: pre-line;
+}
+
+.qcv-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--eruditor-text-tertiary);
+  padding: 10px 14px;
+  background: var(--eruditor-bg-secondary);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.qcv-meta ion-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.qcv-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.qcv-details-btn {
+  --border-radius: 12px;
+  font-weight: 600;
+  min-height: 48px;
+  margin: 0;
+}

@@ -1,0 +1,118 @@
+.eruditor-tab-bar {
+  --background: var(--eruditor-bg-secondary);
+  --border-color: var(--eruditor-border);
+  --color: var(--eruditor-text-tertiary);
+  --color-selected: var(--eruditor-accent-primary);
+  height: 60px;
+  padding-bottom: env(safe-area-inset-bottom, 0);
+  box-shadow: 0 -1px 8px rgba(0, 0, 0, 0.3);
+}
+
+.eruditor-tab-button {
+  --color-selected: var(--eruditor-accent-primary);
+  --ripple-color: rgba(0, 168, 107, 0.2);
+  min-height: 48px;
+  transition: color 0.2s ease;
+}
+
+.eruditor-tab-button ion-icon {
+  font-size: 22px;
+  transition: transform 0.2s ease;
+}
+
+.eruditor-tab-button.tab-selected ion-icon {
+  transform: scale(1.1);
+}
+
+.eruditor-tab-button ion-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  margin-top: 2px;
+}
+
+.eruditor-tab-button-center {
+  position: relative;
+  pointer-events: none;
+  opacity: 0;
+}
+
+ion-menu {
+  --background: var(--eruditor-bg-primary);
+  --width: 280px;
+}
+
+ion-menu ion-header ion-toolbar {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --border-color: var(--eruditor-border);
+}
+
+ion-menu ion-content {
+  --background: var(--eruditor-bg-primary);
+}
+
+ion-menu ion-list {
+  background: transparent;
+  padding: 8px 0;
+}
+
+ion-menu ion-item {
+  --background: transparent;
+  --background-hover: var(--eruditor-bg-tertiary);
+  --background-activated: var(--eruditor-bg-tertiary);
+  --color: var(--eruditor-text-secondary);
+  --border-color: transparent;
+  --padding-start: 16px;
+  --min-height: 48px;
+  font-size: 14px;
+  font-weight: 400;
+  transition: background 0.15s ease;
+}
+
+ion-menu ion-item ion-icon {
+  color: var(--eruditor-text-tertiary);
+  font-size: 20px;
+  margin-right: 12px;
+}
+
+ion-menu ion-item:hover ion-icon,
+ion-menu ion-item:active ion-icon {
+  color: var(--eruditor-accent-primary);
+}
+
+ion-menu ion-badge {
+  --background: var(--eruditor-error);
+  --color: white;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 10px;
+  min-width: 20px;
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  padding: 0 6px;
+}
+
+.menu-divider {
+  height: 1px;
+  background: var(--eruditor-divider);
+  margin: 8px 16px;
+}
+
+ion-toolbar {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --border-color: var(--eruditor-border);
+  --min-height: 56px;
+}
+
+ion-content {
+  --background: var(--eruditor-bg-primary);
+}
+
+ion-title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}

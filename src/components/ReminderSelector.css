@@ -1,0 +1,171 @@
+.reminder-selector {
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.reminder-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease;
+  min-height: 48px;
+  gap: 8px;
+}
+
+.reminder-header:active {
+  background: var(--eruditor-bg-tertiary);
+}
+
+.reminder-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.reminder-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--eruditor-bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.reminder-icon ion-icon {
+  font-size: 20px;
+  color: var(--eruditor-text-tertiary);
+}
+
+.reminder-icon.active {
+  background: rgba(255, 215, 0, 0.12);
+}
+
+.reminder-icon.active ion-icon {
+  color: var(--eruditor-accent-dourado);
+}
+
+.reminder-title {
+  font-size: 12px !important;
+  color: var(--eruditor-text-tertiary) !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 !important;
+}
+
+.reminder-value {
+  font-size: 14px !important;
+  color: var(--eruditor-text-primary) !important;
+  margin-top: 2px !important;
+}
+
+.reminder-value.active {
+  color: var(--eruditor-accent-dourado) !important;
+  font-weight: 500;
+}
+
+.reminder-date-chip {
+  --background: rgba(255, 215, 0, 0.12);
+  --color: var(--eruditor-accent-dourado);
+  font-size: 11px;
+  font-weight: 500;
+  height: 26px;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.reminder-date-chip ion-icon {
+  font-size: 14px;
+}
+
+.reminder-body {
+  border-top: 1px solid var(--eruditor-border);
+  padding: 12px 16px;
+}
+
+.reminder-body-title {
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.reminder-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.reminder-option-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background: var(--eruditor-bg-tertiary);
+  border: 1px solid var(--eruditor-border);
+  border-radius: var(--eruditor-border-radius-md);
+  color: var(--eruditor-text-primary);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.15s ease, background 0.15s ease;
+  min-height: 44px;
+}
+
+.reminder-option-btn:active {
+  border-color: var(--eruditor-accent-dourado);
+  background: rgba(255, 215, 0, 0.05);
+}
+
+.reminder-option-btn ion-icon {
+  font-size: 18px;
+  color: var(--eruditor-accent-dourado);
+}
+
+.reminder-clear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: transparent;
+  border: none;
+  color: var(--eruditor-error);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 40px;
+}
+
+.reminder-clear-btn:active {
+  background: rgba(255, 68, 68, 0.08);
+}
+
+.reminder-clear-btn ion-icon {
+  font-size: 16px;
+}
+
+.reminder-modal {
+  --background: var(--eruditor-bg-primary);
+}
+
+.reminder-datetime-container {
+  padding: 16px;
+}

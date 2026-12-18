@@ -1,0 +1,279 @@
+.areamanage-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 16px;
+  margin: 16px;
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  border: 1px solid var(--eruditor-border);
+}
+
+.areamanage-summary-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.areamanage-summary-number {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--eruditor-accent-primary);
+}
+
+.areamanage-summary-label {
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.areamanage-summary-divider {
+  width: 1px;
+  height: 36px;
+  background: var(--eruditor-divider);
+}
+
+.areamanage-search-container {
+  padding: 0 16px 8px;
+}
+
+.areamanage-searchbar {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --icon-color: var(--eruditor-accent-primary);
+  --border-radius: 8px;
+  padding: 0;
+  min-height: 44px;
+}
+
+.areamanage-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 32px;
+  text-align: center;
+}
+
+.areamanage-empty-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(0, 168, 107, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.areamanage-empty-icon ion-icon {
+  font-size: 32px;
+  color: var(--eruditor-accent-primary);
+  opacity: 0.7;
+}
+
+.areamanage-empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--eruditor-text-primary);
+  margin: 0 0 6px;
+}
+
+.areamanage-empty-text {
+  font-size: 14px;
+  color: var(--eruditor-text-secondary);
+  margin: 0 0 20px;
+}
+
+.areamanage-create-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: var(--eruditor-accent-primary);
+  border: none;
+  border-radius: var(--eruditor-border-radius-md);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 44px;
+}
+
+.areamanage-create-btn:active {
+  opacity: 0.8;
+}
+
+.areamanage-list {
+  background: transparent;
+  padding: 0 16px;
+}
+
+.areamanage-item {
+  --background: var(--eruditor-bg-secondary);
+  --background-hover: var(--eruditor-bg-tertiary);
+  --border-color: transparent;
+  --padding-start: 14px;
+  --padding-end: 8px;
+  --min-height: 60px;
+  border-radius: var(--eruditor-border-radius-md);
+  margin-bottom: 6px;
+}
+
+.areamanage-color-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-right: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.areamanage-item-name {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: var(--eruditor-text-primary) !important;
+  margin-bottom: 2px !important;
+}
+
+.areamanage-item-count {
+  font-size: 12px !important;
+  color: var(--eruditor-text-tertiary) !important;
+}
+
+.areamanage-item-actions {
+  display: flex;
+  gap: 2px;
+}
+
+.areamanage-item-actions ion-button {
+  --color: var(--eruditor-text-secondary);
+  --color-hover: var(--eruditor-accent-primary);
+  --padding-start: 8px;
+  --padding-end: 8px;
+  min-height: 40px;
+}
+
+.areamanage-modal {
+  --background: var(--eruditor-bg-primary);
+  --height: auto;
+}
+
+.areamanage-modal ion-toolbar {
+  --background: var(--eruditor-bg-secondary);
+}
+
+.areamanage-modal-form {
+  padding: 20px 16px;
+}
+
+.areamanage-modal-field {
+  margin-bottom: 20px;
+}
+
+.areamanage-modal-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.areamanage-modal-input {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --padding-start: 14px;
+  --padding-end: 14px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  border-radius: var(--eruditor-border-radius-md);
+  font-size: 16px;
+  min-height: 48px;
+  border: 1px solid transparent;
+}
+
+.areamanage-modal-input:focus {
+  border-color: var(--eruditor-accent-primary);
+}
+
+.areamanage-input-error {
+  border-color: var(--eruditor-error) !important;
+}
+
+.areamanage-error-text {
+  font-size: 12px;
+  color: var(--eruditor-error);
+  margin: 6px 0 0 4px;
+}
+
+.areamanage-color-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.areamanage-color-option {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.areamanage-color-option:active {
+  transform: scale(0.9);
+}
+
+.areamanage-color-option.selected {
+  border-color: white;
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.areamanage-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  border: 1px solid var(--eruditor-border);
+}
+
+.areamanage-preview-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.areamanage-preview-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--eruditor-text-primary);
+}
+
+@media (max-width: 360px) {
+  .areamanage-color-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+
+  .areamanage-item-name {
+    font-size: 14px !important;
+  }
+}

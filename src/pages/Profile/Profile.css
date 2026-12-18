@@ -1,0 +1,241 @@
+.profile-container {
+  padding: 16px;
+  padding-bottom: 32px;
+}
+
+.profile-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  text-align: center;
+  color: var(--eruditor-text-secondary);
+  gap: 16px;
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 0 20px;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 12px;
+}
+
+.profile-avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--eruditor-accent-primary), var(--eruditor-accent-ciano));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.profile-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--eruditor-text-primary);
+  margin: 0 0 6px;
+}
+
+.profile-name-edit {
+  color: var(--eruditor-accent-primary);
+  font-style: italic;
+  font-size: 16px;
+}
+
+.profile-type-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  background: rgba(0, 168, 107, 0.1);
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--eruditor-accent-primary);
+}
+
+.profile-type-badge ion-icon {
+  font-size: 14px;
+}
+
+.profile-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 16px;
+  margin-bottom: 20px;
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  border: 1px solid var(--eruditor-border);
+}
+
+.profile-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.profile-stat-number {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--eruditor-accent-primary);
+}
+
+.profile-stat-label {
+  font-size: 11px;
+  color: var(--eruditor-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.profile-stat-divider {
+  width: 1px;
+  height: 32px;
+  background: var(--eruditor-divider);
+}
+
+.profile-section {
+  margin-bottom: 24px;
+}
+
+.profile-section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--eruditor-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 12px;
+}
+
+.profile-field {
+  margin-bottom: 16px;
+}
+
+.profile-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+  margin-bottom: 6px;
+}
+
+.profile-label ion-icon {
+  font-size: 14px;
+}
+
+.profile-value {
+  font-size: 15px;
+  color: var(--eruditor-text-primary);
+  margin: 0;
+  padding: 8px 0;
+}
+
+.profile-email {
+  color: var(--eruditor-text-secondary);
+  font-size: 14px;
+}
+
+.profile-value-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--eruditor-text-primary);
+  padding: 8px 0;
+}
+
+.profile-value-with-icon ion-icon {
+  font-size: 18px;
+  color: var(--eruditor-accent-primary);
+}
+
+.profile-hint {
+  font-size: 11px;
+  color: var(--eruditor-text-tertiary);
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.profile-empty-text {
+  font-size: 14px;
+  color: var(--eruditor-text-tertiary);
+  margin: 8px 0;
+  font-style: italic;
+}
+
+.profile-input {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --padding-start: 12px;
+  --padding-end: 12px;
+  --padding-top: 10px;
+  --padding-bottom: 10px;
+  border-radius: var(--eruditor-border-radius-md);
+  font-size: 15px;
+  min-height: 44px;
+  border: 1px solid var(--eruditor-border);
+  transition: border-color 0.2s ease;
+}
+
+.profile-input:focus {
+  border-color: var(--eruditor-accent-primary);
+}
+
+.profile-select {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --padding-start: 12px;
+  --padding-end: 12px;
+  border-radius: var(--eruditor-border-radius-md);
+  font-size: 15px;
+  min-height: 44px;
+  border: 1px solid var(--eruditor-border);
+}
+
+.profile-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 0;
+}
+
+.profile-interest-chip {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-accent-primary);
+  border: 1px solid var(--eruditor-accent-primary);
+  font-size: 12px;
+  font-weight: 500;
+  height: 28px;
+}
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--eruditor-divider);
+}
+
+.profile-actions ion-button {
+  --border-radius: var(--eruditor-border-radius-md);
+  font-weight: 600;
+  min-height: 48px;
+}

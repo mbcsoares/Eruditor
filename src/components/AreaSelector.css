@@ -1,0 +1,126 @@
+.area-selector {
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.area-selector-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease;
+  min-height: 48px;
+}
+
+.area-selector-header:active {
+  background: var(--eruditor-bg-tertiary);
+}
+
+.area-selector-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.area-selector-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.area-selector-title {
+  font-size: 12px !important;
+  color: var(--eruditor-text-tertiary) !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 !important;
+}
+
+.area-selector-value {
+  font-size: 14px !important;
+  color: var(--eruditor-text-primary) !important;
+  margin-top: 2px !important;
+}
+
+.area-selector-chevron {
+  font-size: 18px;
+  color: var(--eruditor-text-tertiary);
+  transition: transform 0.25s ease;
+}
+
+.area-selector-chevron.rotated {
+  transform: rotate(180deg);
+}
+
+.area-selector-body {
+  border-top: 1px solid var(--eruditor-border);
+  padding: 8px 0;
+}
+
+.area-selector-search {
+  --background: var(--eruditor-bg-tertiary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --icon-color: var(--eruditor-accent-primary);
+  --border-radius: 6px;
+  padding: 0 8px;
+  margin-bottom: 4px;
+  min-height: 40px;
+}
+
+.area-selector-list {
+  background: transparent;
+  padding: 0;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.area-selector-item {
+  --background: transparent;
+  --background-hover: var(--eruditor-bg-tertiary);
+  --background-activated: var(--eruditor-bg-tertiary);
+  --border-color: transparent;
+  --padding-start: 16px;
+  --min-height: 44px;
+  font-size: 14px;
+}
+
+.area-selector-item ion-radio {
+  --color: var(--eruditor-text-tertiary);
+  --color-checked: var(--eruditor-accent-primary);
+}
+
+.area-selector-create-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--eruditor-border);
+  color: var(--eruditor-accent-primary);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease;
+  min-height: 44px;
+}
+
+.area-selector-create-btn:active {
+  background: rgba(0, 168, 107, 0.08);
+}
+
+.area-selector-create-btn ion-icon {
+  font-size: 18px;
+}

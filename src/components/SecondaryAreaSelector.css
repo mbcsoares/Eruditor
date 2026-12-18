@@ -1,0 +1,151 @@
+.secondary-area-selector {
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.secondary-area-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease;
+  min-height: 48px;
+}
+
+.secondary-area-header:active {
+  background: var(--eruditor-bg-tertiary);
+}
+
+.secondary-area-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.secondary-area-header-icon {
+  font-size: 20px;
+  color: var(--eruditor-accent-ciano);
+}
+
+.secondary-area-title {
+  font-size: 12px !important;
+  color: var(--eruditor-text-tertiary) !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 !important;
+}
+
+.secondary-area-value {
+  font-size: 14px !important;
+  color: var(--eruditor-text-primary) !important;
+  margin-top: 2px !important;
+}
+
+.secondary-area-chevron {
+  font-size: 20px;
+  color: var(--eruditor-accent-ciano);
+  transition: transform 0.25s ease;
+}
+
+.secondary-area-chevron.rotated {
+  transform: rotate(45deg);
+}
+
+.secondary-area-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 16px 12px;
+}
+
+.secondary-area-chip {
+  font-size: 12px;
+  font-weight: 500;
+  height: 28px;
+  margin: 0;
+}
+
+.secondary-area-chip ion-icon {
+  font-size: 16px;
+  margin-left: 4px;
+}
+
+.secondary-area-body {
+  border-top: 1px solid var(--eruditor-border);
+  padding: 8px 0;
+}
+
+.secondary-area-search {
+  --background: var(--eruditor-bg-tertiary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --icon-color: var(--eruditor-accent-primary);
+  --border-radius: 6px;
+  padding: 0 8px;
+  margin-bottom: 8px;
+  min-height: 40px;
+}
+
+.secondary-area-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 12px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.secondary-area-option {
+  font-size: 12px;
+  font-weight: 500;
+  height: 28px;
+  margin: 0;
+  transition: all 0.15s ease;
+}
+
+.secondary-area-option:active {
+  transform: scale(0.95);
+}
+
+.secondary-area-empty {
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  font-size: 13px;
+  color: var(--eruditor-text-tertiary);
+  margin: 0;
+}
+
+.secondary-area-create-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--eruditor-border);
+  color: var(--eruditor-accent-primary);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease;
+  min-height: 44px;
+}
+
+.secondary-area-create-btn:active {
+  background: rgba(0, 168, 107, 0.08);
+}
+
+.secondary-area-create-btn ion-icon {
+  font-size: 18px;
+}

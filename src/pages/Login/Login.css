@@ -1,0 +1,420 @@
+/* ============================================
+   Tela de Login - Eruditor
+   Design minimalista, tema escuro, otimizado para uma mão
+   ============================================ */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--eruditor-bg-primary);
+  padding: var(--eruditor-spacing-lg);
+}
+
+/* ============================================
+   Header
+   ============================================ */
+.login-header {
+  flex: 0 0 auto;
+  padding-top: 8vh;
+  margin-bottom: var(--eruditor-spacing-lg);
+  text-align: center;
+}
+
+.login-logo {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto var(--eruditor-spacing-sm);
+  background: linear-gradient(135deg, var(--eruditor-accent-primary), var(--eruditor-accent-ciano));
+  border-radius: var(--eruditor-border-radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(0, 168, 107, 0.15);
+}
+
+.login-logo-icon {
+  font-size: 32px;
+  color: white;
+}
+
+.login-title {
+  font-size: var(--eruditor-font-size-xxl);
+  font-weight: 700;
+  color: var(--eruditor-text-primary);
+  margin: 0 0 var(--eruditor-spacing-xs);
+  letter-spacing: -0.5px;
+}
+
+.login-subtitle {
+  font-size: var(--eruditor-font-size-sm);
+  color: var(--eruditor-text-secondary);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* ============================================
+   Formulário
+   ============================================ */
+.login-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: var(--eruditor-spacing-md);
+}
+
+.login-form-group {
+  margin-bottom: var(--eruditor-spacing-md);
+}
+
+.login-label {
+  display: block;
+  font-size: var(--eruditor-font-size-xs);
+  color: var(--eruditor-text-secondary);
+  margin-bottom: var(--eruditor-spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+/* ============================================
+   Inputs - Altura mínima 48px para toque
+   ============================================ */
+.login-input {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--eruditor-spacing-md);
+  background: var(--eruditor-bg-secondary);
+  border: 1px solid var(--eruditor-border);
+  border-radius: var(--eruditor-border-radius-md);
+  color: var(--eruditor-text-primary);
+  font-size: var(--eruditor-font-size-md);
+  font-family: var(--eruditor-font-family);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  outline: none;
+  -webkit-appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.login-input::placeholder {
+  color: var(--eruditor-text-tertiary);
+}
+
+.login-input:focus {
+  border-color: var(--eruditor-accent-primary);
+  box-shadow: 0 0 0 3px rgba(0, 168, 107, 0.15);
+}
+
+.login-input-error {
+  border-color: var(--eruditor-error) !important;
+}
+
+.login-input-error:focus {
+  box-shadow: 0 0 0 3px rgba(255, 68, 68, 0.15) !important;
+}
+
+/* ============================================
+   Input com ícone
+   ============================================ */
+.login-input-icon {
+  position: relative;
+}
+
+.login-input-icon .login-input {
+  padding-right: 48px;
+}
+
+.login-input-icon ion-icon {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--eruditor-text-tertiary);
+  font-size: 20px;
+  pointer-events: none;
+}
+
+.login-input-icon ion-icon[icon="eye-outline"],
+.login-input-icon ion-icon[icon="eye-off-outline"] {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* ============================================
+   Botões - Altura mínima 48px para toque
+   ============================================ */
+.login-button {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--eruditor-spacing-md);
+  background: linear-gradient(135deg, var(--eruditor-accent-primary), #008f5a);
+  border: none;
+  border-radius: var(--eruditor-border-radius-md);
+  color: white;
+  font-size: var(--eruditor-font-size-md);
+  font-weight: 600;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  margin-top: var(--eruditor-spacing-sm);
+  position: relative;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.login-button::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.login-button:active::after {
+  width: 300px;
+  height: 300px;
+}
+
+.login-button:active {
+  transform: scale(0.98);
+}
+
+.login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.login-button-secondary {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--eruditor-spacing-md);
+  background: transparent;
+  border: 1px solid var(--eruditor-border);
+  border-radius: var(--eruditor-border-radius-md);
+  color: var(--eruditor-accent-primary);
+  font-size: var(--eruditor-font-size-md);
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  margin-top: var(--eruditor-spacing-md);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.login-button-secondary:active {
+  background: rgba(0, 168, 107, 0.1);
+}
+
+.login-button-quick {
+  flex: 1;
+  min-width: 140px;
+  min-height: 48px;
+  padding: 10px 12px;
+  background: var(--eruditor-bg-secondary);
+  border: 1px solid var(--eruditor-border);
+  border-radius: var(--eruditor-border-radius-md);
+  color: var(--eruditor-text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.login-button-quick:active {
+  background: var(--eruditor-bg-tertiary);
+  border-color: var(--eruditor-accent-primary);
+}
+
+.login-button-quick ion-icon {
+  color: var(--eruditor-accent-primary);
+  flex-shrink: 0;
+}
+
+.login-button-quick:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.login-button + .login-button-secondary {
+  margin-top: 12px;
+}
+
+.login-forgot-link {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: none;
+  border: none;
+  color: var(--eruditor-text-tertiary);
+  font-size: 13px;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  padding: 12px 0 4px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.login-forgot-link:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ============================================
+   Loading Spinner
+   ============================================ */
+.login-spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: login-spin 0.6s linear infinite;
+  vertical-align: middle;
+  margin-right: var(--eruditor-spacing-sm);
+}
+
+@keyframes login-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================
+   Mensagem de Erro
+   ============================================ */
+.login-error {
+  background: rgba(255, 68, 68, 0.1);
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  border-radius: var(--eruditor-border-radius-md);
+  padding: var(--eruditor-spacing-md);
+  margin-bottom: var(--eruditor-spacing-md);
+  display: flex;
+  align-items: center;
+  gap: var(--eruditor-spacing-sm);
+}
+
+.login-error-icon {
+  color: var(--eruditor-error);
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.login-error-text {
+  color: var(--eruditor-error);
+  font-size: var(--eruditor-font-size-sm);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* ============================================
+   Separador
+   ============================================ */
+.login-divider {
+  display: flex;
+  align-items: center;
+  margin: var(--eruditor-spacing-lg) 0;
+  gap: var(--eruditor-spacing-md);
+}
+
+.login-divider-line {
+  flex: 1;
+  height: 1px;
+  background: var(--eruditor-divider);
+}
+
+.login-divider-text {
+  font-size: var(--eruditor-font-size-xs);
+  color: var(--eruditor-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+.login-footer {
+  flex: 0 0 auto;
+  text-align: center;
+  padding-bottom: calc(var(--eruditor-spacing-lg) + env(safe-area-inset-bottom, 16px));
+}
+
+.login-footer-text {
+  font-size: var(--eruditor-font-size-xs);
+  color: var(--eruditor-text-tertiary);
+  margin: 0;
+}
+
+.login-footer-link {
+  color: var(--eruditor-accent-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-version {
+  font-size: 11px;
+  color: var(--eruditor-text-tertiary);
+  text-align: center;
+  margin-top: var(--eruditor-spacing-sm);
+}
+
+/* ============================================
+   Responsividade
+   ============================================ */
+@media (max-width: 360px) {
+  .login-container {
+    padding: var(--eruditor-spacing-md);
+  }
+
+  .login-header {
+    padding-top: 6vh;
+  }
+
+  .login-logo {
+    width: 56px;
+    height: 56px;
+  }
+
+  .login-title {
+    font-size: var(--eruditor-font-size-xl);
+  }
+}
+
+/* ============================================
+   Animações de Entrada
+   ============================================ */
+@keyframes login-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-header,
+.login-form,
+.login-footer {
+  animation: login-fade-in 0.4s ease forwards;
+}
+
+.login-form {
+  animation-delay: 0.1s;
+}
+
+.login-footer {
+  animation-delay: 0.2s;
+}

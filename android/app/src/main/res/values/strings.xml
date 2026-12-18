@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Eruditor</string>
+    <string name="title_activity_main">Eruditor</string>
+    <string name="package_name">com.eruditor.app</string>
+    <string name="custom_url_scheme">com.eruditor.app</string>
+</resources>

@@ -1,0 +1,133 @@
+.connection-search {
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.connection-search-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease;
+  min-height: 48px;
+}
+
+.connection-search-header:active {
+  background: var(--eruditor-bg-tertiary);
+}
+
+.connection-search-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.connection-search-header-icon {
+  font-size: 20px;
+  color: var(--eruditor-accent-primary);
+}
+
+.connection-search-title {
+  font-size: 12px !important;
+  color: var(--eruditor-text-tertiary) !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 !important;
+}
+
+.connection-search-value {
+  font-size: 14px !important;
+  color: var(--eruditor-text-primary) !important;
+  margin-top: 2px !important;
+}
+
+.connection-search-chevron {
+  font-size: 20px;
+  color: var(--eruditor-accent-primary);
+  transition: transform 0.25s ease;
+}
+
+.connection-search-chevron.rotated {
+  transform: rotate(45deg);
+}
+
+.connection-search-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 16px 12px;
+}
+
+.connection-chip {
+  --background: rgba(0, 168, 107, 0.12);
+  --color: var(--eruditor-accent-primary);
+  font-size: 12px;
+  font-weight: 500;
+  height: 28px;
+  margin: 0;
+}
+
+.connection-chip ion-icon {
+  font-size: 16px;
+  margin-left: 4px;
+  color: var(--eruditor-error);
+}
+
+.connection-search-body {
+  border-top: 1px solid var(--eruditor-border);
+  padding: 8px 0;
+}
+
+.connection-search-input {
+  --background: var(--eruditor-bg-tertiary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --icon-color: var(--eruditor-accent-primary);
+  --border-radius: 6px;
+  padding: 0 8px;
+  margin-bottom: 4px;
+  min-height: 40px;
+}
+
+.connection-suggestions-list {
+  background: transparent;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.connection-suggestion-item {
+  --background: transparent;
+  --background-hover: var(--eruditor-bg-tertiary);
+  --border-color: transparent;
+  --padding-start: 16px;
+  --min-height: 44px;
+  font-size: 14px;
+}
+
+.connection-suggestion-title {
+  font-size: 14px;
+  color: var(--eruditor-text-primary);
+  display: block;
+}
+
+.connection-suggestion-area {
+  font-size: 11px !important;
+  color: var(--eruditor-text-tertiary) !important;
+  margin-top: 2px !important;
+}
+
+.connection-search-empty {
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  color: var(--eruditor-text-tertiary);
+  margin: 0;
+}

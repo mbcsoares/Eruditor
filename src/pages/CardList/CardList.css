@@ -1,0 +1,249 @@
+.cardlist-search-container {
+  padding: 12px 16px 0;
+}
+
+.cardlist-searchbar {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --icon-color: var(--eruditor-accent-primary);
+  --clear-button-color: var(--eruditor-text-tertiary);
+  --border-radius: 8px;
+  --box-shadow: none;
+  padding: 0;
+  min-height: 44px;
+}
+
+.cardlist-chips-container {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  padding: 8px 16px 12px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.cardlist-chips-container::-webkit-scrollbar {
+  display: none;
+}
+
+.cardlist-chip {
+  --background: transparent;
+  --color: var(--eruditor-text-secondary);
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 500;
+  height: 32px;
+  margin: 0;
+  transition: all 0.2s ease;
+}
+
+.cardlist-chip:hover {
+  opacity: 0.8;
+}
+
+.cardlist-skeleton-container {
+  padding: 8px 16px;
+}
+
+.cardlist-skeleton-item {
+  padding: 16px;
+  margin-bottom: 8px;
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+}
+
+.cardlist-skeleton-item ion-skeleton-text {
+  --background: var(--eruditor-bg-tertiary);
+  --background-rgb: 44, 44, 44;
+  margin: 6px 0;
+  border-radius: 4px;
+}
+
+.cardlist-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 32px;
+  text-align: center;
+}
+
+.cardlist-empty-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(0, 168, 107, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.cardlist-empty-icon ion-icon {
+  font-size: 36px;
+  color: var(--eruditor-accent-primary);
+  opacity: 0.7;
+}
+
+.cardlist-empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--eruditor-text-primary);
+  margin: 0 0 8px;
+}
+
+.cardlist-empty-text {
+  font-size: 14px;
+  color: var(--eruditor-text-secondary);
+  margin: 0 0 16px;
+  line-height: 1.5;
+  max-width: 280px;
+}
+
+.cardlist-clear-filter {
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid var(--eruditor-border);
+  border-radius: var(--eruditor-border-radius-md);
+  color: var(--eruditor-accent-primary);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  transition: background 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 40px;
+}
+
+.cardlist-clear-filter:active {
+  background: rgba(0, 168, 107, 0.1);
+}
+
+.cardlist-list {
+  background: transparent;
+  padding: 0 16px;
+}
+
+.cardlist-item {
+  --background: var(--eruditor-bg-secondary);
+  --background-hover: var(--eruditor-bg-tertiary);
+  --background-activated: var(--eruditor-bg-tertiary);
+  --border-color: transparent;
+  --padding-start: 0;
+  --padding-end: 12px;
+  --inner-padding-end: 0;
+  --min-height: 80px;
+  border-radius: var(--eruditor-border-radius-md);
+  margin-bottom: 8px;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cardlist-item:active {
+  transform: scale(0.99);
+}
+
+.cardlist-color-indicator {
+  width: 4px;
+  min-height: 80px;
+  border-radius: 2px 0 0 2px;
+  flex-shrink: 0;
+}
+
+.cardlist-item-content {
+  flex: 1;
+  padding: 12px 14px;
+  overflow: hidden;
+}
+
+.cardlist-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.cardlist-item-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--eruditor-text-primary);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cardlist-connection-badge {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  background: rgba(0, 168, 107, 0.12);
+  border-radius: 10px;
+  padding: 2px 8px;
+  flex-shrink: 0;
+}
+
+.cardlist-connection-badge ion-icon {
+  font-size: 12px;
+  color: var(--eruditor-accent-primary);
+}
+
+.cardlist-connection-badge span {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--eruditor-accent-primary);
+}
+
+.cardlist-item-preview {
+  font-size: 13px;
+  color: var(--eruditor-text-secondary);
+  margin: 4px 0 8px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cardlist-item-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cardlist-item-date {
+  font-size: 11px;
+  color: var(--eruditor-text-tertiary);
+}
+
+.cardlist-item-chevron {
+  font-size: 18px;
+  color: var(--eruditor-text-tertiary);
+  flex-shrink: 0;
+  margin-left: 4px;
+}
+
+.cardlist-count {
+  text-align: center;
+  padding: 12px 16px 24px;
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+}
+
+@media (max-width: 360px) {
+  .cardlist-item-title {
+    font-size: 14px;
+  }
+
+  .cardlist-item-preview {
+    font-size: 12px;
+  }
+
+  .cardlist-chip {
+    font-size: 11px;
+    height: 28px;
+  }
+}

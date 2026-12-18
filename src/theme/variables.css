@@ -1,0 +1,118 @@
+:root,
+[data-theme="dark"] {
+  --eruditor-bg-primary: #050A15;
+  --eruditor-bg-secondary: #111827;
+  --eruditor-bg-tertiary: #1E293B;
+  --eruditor-bg-card: #0F172A;
+
+  --eruditor-text-primary: #FFFFFF;
+  --eruditor-text-secondary: #9CA3AF;
+  --eruditor-text-tertiary: #6B7280;
+
+  --eruditor-accent-primary: #D81B60;
+  --eruditor-accent-secondary: #00E5FF;
+  --eruditor-accent-dourado: #FFD54F;
+  --eruditor-accent-success: #00E676;
+  --eruditor-accent-cinza: #6B7280;
+
+  --eruditor-border: #1F2937;
+  --eruditor-divider: #1E293B;
+
+  --eruditor-success: #00E676;
+  --eruditor-warning: #FFD54F;
+  --eruditor-error: #EF4444;
+  --eruditor-info: #00E5FF;
+
+  --eruditor-font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --eruditor-font-size-xs: 12px;
+  --eruditor-font-size-sm: 14px;
+  --eruditor-font-size-md: 16px;
+  --eruditor-font-size-lg: 20px;
+  --eruditor-font-size-xl: 24px;
+  --eruditor-font-size-xxl: 32px;
+
+  --eruditor-spacing-xs: 4px;
+  --eruditor-spacing-sm: 8px;
+  --eruditor-spacing-md: 16px;
+  --eruditor-spacing-lg: 24px;
+  --eruditor-spacing-xl: 32px;
+
+  --eruditor-border-radius-sm: 4px;
+  --eruditor-border-radius-md: 8px;
+  --eruditor-border-radius-lg: 16px;
+  --eruditor-border-radius-round: 50%;
+
+  --eruditor-shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --eruditor-shadow-md: 0 4px 6px rgba(0,0,0,0.4);
+  --eruditor-shadow-lg: 0 10px 20px rgba(0,0,0,0.5);
+
+  --eruditor-bottom-nav-height: 56px;
+  --eruditor-toolbar-height: 56px;
+  --eruditor-fab-size: 56px;
+
+  --eruditor-z-base: 1;
+  --eruditor-z-dropdown: 100;
+  --eruditor-z-modal: 200;
+  --eruditor-z-toast: 300;
+}
+
+[data-theme="light"] {
+  --eruditor-bg-primary: #FFFFFF;
+  --eruditor-bg-secondary: #F5F5F5;
+  --eruditor-bg-tertiary: #EEEEEE;
+  --eruditor-bg-card: #FAFAFA;
+
+  --eruditor-text-primary: #121212;
+  --eruditor-text-secondary: #616161;
+  --eruditor-text-tertiary: #9E9E9E;
+
+  --eruditor-accent-primary: #C2185B;
+  --eruditor-accent-secondary: #00B8D4;
+  --eruditor-accent-dourado: #FFC107;
+  --eruditor-accent-success: #00C853;
+  --eruditor-accent-cinza: #9E9E9E;
+
+  --eruditor-border: #E0E0E0;
+  --eruditor-divider: #EEEEEE;
+
+  --eruditor-success: #00C853;
+  --eruditor-warning: #FFC107;
+  --eruditor-error: #D32F2F;
+  --eruditor-info: #00B8D4;
+
+  --eruditor-shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --eruditor-shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+  --eruditor-shadow-lg: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+ion-toolbar {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --border-color: var(--eruditor-border);
+}
+
+ion-content {
+  --background: var(--eruditor-bg-primary);
+}
+
+ion-item {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+}
+
+ion-menu {
+  --background: var(--eruditor-bg-primary);
+}
+
+ion-list {
+  --background: transparent;
+}
+
+ion-badge {
+  --background: var(--eruditor-error);
+  --color: white;
+}
+
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}

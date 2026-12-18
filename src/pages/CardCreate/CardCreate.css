@@ -1,0 +1,238 @@
+.cardcreate-form {
+  padding: 16px;
+  padding-bottom: 80px;
+}
+
+.cardcreate-field {
+  margin-bottom: 20px;
+}
+
+.cardcreate-label {
+  display: block;
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.cardcreate-input {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --padding-start: 14px;
+  --padding-end: 14px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  border-radius: var(--eruditor-border-radius-md);
+  font-size: 15px;
+  min-height: 48px;
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.cardcreate-input:focus,
+.cardcreate-input.has-focus {
+  border-color: var(--eruditor-accent-primary);
+}
+
+.cardcreate-input-error {
+  border-color: var(--eruditor-error) !important;
+}
+
+.cardcreate-textarea {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --placeholder-color: var(--eruditor-text-tertiary);
+  --padding-start: 14px;
+  --padding-end: 14px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  border-radius: var(--eruditor-border-radius-md);
+  font-size: 15px;
+  min-height: 120px;
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.cardcreate-textarea:focus,
+.cardcreate-textarea.has-focus {
+  border-color: var(--eruditor-accent-primary);
+}
+
+.cardcreate-error-text {
+  font-size: 12px;
+  color: var(--eruditor-error);
+  margin: 6px 0 0 4px;
+}
+
+.cardcreate-hint {
+  font-size: 11px;
+  color: var(--eruditor-text-tertiary);
+  margin: 6px 0 0 4px;
+  font-style: italic;
+}
+
+.cardcreate-image-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.cardcreate-image-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--eruditor-bg-secondary);
+  border: 1px solid var(--eruditor-border);
+  border-radius: var(--eruditor-border-radius-md);
+  color: var(--eruditor-text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  min-height: 44px;
+}
+
+.cardcreate-image-btn:active {
+  background: var(--eruditor-bg-tertiary);
+  border-color: var(--eruditor-accent-primary);
+}
+
+.cardcreate-image-btn ion-icon {
+  font-size: 18px;
+  color: var(--eruditor-accent-primary);
+}
+
+.cardcreate-footer {
+  padding: 12px 16px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom, 0));
+  background: var(--eruditor-bg-secondary);
+  border-top: 1px solid var(--eruditor-border);
+}
+
+.cardcreate-save-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--eruditor-accent-primary), #008f5a);
+  border: none;
+  border-radius: var(--eruditor-border-radius-md);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  min-height: 48px;
+}
+
+.cardcreate-save-btn:active {
+  transform: scale(0.98);
+}
+
+.cardcreate-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cardcreate-save-btn ion-icon {
+  font-size: 20px;
+}
+
+.cardcreate-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: cardcreate-spin 0.6s linear infinite;
+}
+
+@keyframes cardcreate-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.cardcreate-image-preview {
+  position: relative;
+  border-radius: var(--eruditor-border-radius-md);
+  overflow: hidden;
+  background: var(--eruditor-bg-secondary);
+}
+
+.cardcreate-preview-img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+}
+
+.cardcreate-image-remove-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px;
+  background: rgba(255, 68, 68, 0.1);
+  border: none;
+  border-top: 1px solid rgba(255, 68, 68, 0.2);
+  color: var(--eruditor-error);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--eruditor-font-family);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease;
+  min-height: 44px;
+}
+
+.cardcreate-image-remove-btn:active {
+  background: rgba(255, 68, 68, 0.2);
+}
+
+.cardcreate-image-remove-btn ion-icon {
+  font-size: 16px;
+}
+
+ion-action-sheet {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+  --button-color: var(--eruditor-text-primary);
+}
+
+ion-action-sheet .action-sheet-title {
+  color: var(--eruditor-text-secondary) !important;
+  font-size: 14px !important;
+}
+
+ion-action-sheet .action-sheet-button {
+  color: var(--eruditor-text-primary) !important;
+}
+
+ion-action-sheet .action-sheet-button.action-sheet-cancel {
+  color: var(--eruditor-text-tertiary) !important;
+}
+
+@media (max-width: 360px) {
+  .cardcreate-form {
+    padding: 12px;
+  }
+
+  .cardcreate-input {
+    font-size: 14px;
+  }
+
+  .cardcreate-save-btn {
+    font-size: 14px;
+  }
+}

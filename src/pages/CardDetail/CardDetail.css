@@ -1,0 +1,303 @@
+.carddetail-container {
+  padding: 16px;
+  padding-bottom: 32px;
+}
+
+.carddetail-skeleton {
+  padding: 24px 16px;
+}
+
+.carddetail-skeleton ion-skeleton-text {
+  --background: var(--eruditor-bg-secondary);
+  margin: 8px 0;
+  border-radius: 6px;
+}
+
+.carddetail-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  text-align: center;
+  color: var(--eruditor-text-secondary);
+}
+
+.carddetail-empty-icon {
+  font-size: 56px;
+  color: var(--eruditor-text-tertiary);
+  margin-bottom: 16px;
+}
+
+.carddetail-image-container {
+  margin: -16px -16px 16px -16px;
+  border-radius: 0;
+  overflow: hidden;
+  max-height: 280px;
+  background: var(--eruditor-bg-secondary);
+}
+
+.carddetail-image {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+}
+
+.carddetail-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--eruditor-text-primary);
+  margin: 0 0 8px;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+}
+
+.carddetail-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.carddetail-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+}
+
+.carddetail-meta-item ion-icon {
+  font-size: 14px;
+}
+
+.carddetail-section {
+  margin-bottom: 20px;
+}
+
+.carddetail-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--eruditor-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 10px;
+}
+
+.carddetail-section-title ion-icon {
+  font-size: 16px;
+  color: var(--eruditor-accent-primary);
+}
+
+.carddetail-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.carddetail-content {
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  padding: 14px 16px;
+  border: 1px solid var(--eruditor-border);
+}
+
+.carddetail-paragraph {
+  font-size: 15px;
+  color: var(--eruditor-text-primary);
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+
+.carddetail-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.carddetail-reference {
+  background: var(--eruditor-bg-secondary);
+  border-radius: var(--eruditor-border-radius-md);
+  padding: 14px 16px;
+  border: 1px solid var(--eruditor-border);
+  border-left: 3px solid var(--eruditor-accent-dourado);
+}
+
+.carddetail-reference p {
+  font-size: 14px;
+  color: var(--eruditor-text-primary);
+  margin: 0;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.carddetail-connection-count {
+  --background: var(--eruditor-accent-primary);
+  --color: white;
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: 6px;
+  border-radius: 10px;
+  padding: 2px 8px;
+}
+
+.carddetail-connections-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.carddetail-connection-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--eruditor-bg-secondary);
+  border: 1px solid var(--eruditor-border);
+  border-radius: var(--eruditor-border-radius-md);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  text-align: left;
+}
+
+.carddetail-connection-item:active {
+  background: var(--eruditor-bg-tertiary);
+  border-color: var(--eruditor-accent-primary);
+}
+
+.carddetail-connection-info {
+  flex: 1;
+  overflow: hidden;
+}
+
+.carddetail-connection-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--eruditor-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.carddetail-connection-preview {
+  display: block;
+  font-size: 12px;
+  color: var(--eruditor-text-tertiary);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.carddetail-connection-item ion-icon {
+  font-size: 18px;
+  color: var(--eruditor-text-tertiary);
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.carddetail-empty-text {
+  font-size: 13px;
+  color: var(--eruditor-text-tertiary);
+  margin: 0;
+  font-style: italic;
+}
+
+.carddetail-actions {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.carddetail-actions ion-button {
+  --border-radius: var(--eruditor-border-radius-md);
+  --padding-top: 14px;
+  --padding-bottom: 14px;
+  font-weight: 600;
+  font-size: 15px;
+  min-height: 48px;
+}
+
+.carddetail-alert {
+  --background: var(--eruditor-bg-secondary);
+  --color: var(--eruditor-text-primary);
+}
+
+.carddetail-alert .alert-title {
+  color: var(--eruditor-text-primary) !important;
+}
+
+.carddetail-alert .alert-message {
+  color: var(--eruditor-text-secondary) !important;
+}
+
+.carddetail-alert .alert-button {
+  color: var(--eruditor-text-primary) !important;
+}
+
+.carddetail-alert .danger {
+  color: var(--eruditor-error) !important;
+  font-weight: 700;
+}
+
+.carddetail-reminder-active {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: rgba(255, 215, 0, 0.06);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: var(--eruditor-border-radius-md);
+}
+
+.carddetail-reminder-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.carddetail-reminder-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 215, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carddetail-reminder-icon ion-icon {
+  font-size: 18px;
+  color: var(--eruditor-accent-dourado);
+}
+
+.carddetail-reminder-date {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--eruditor-text-primary);
+  margin: 0;
+}
+
+.carddetail-reminder-status {
+  font-size: 11px;
+  color: var(--eruditor-text-tertiary);
+  margin: 2px 0 0;
+}
+
+.carddetail-reminder-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.carddetail-reminder-empty p {
+  font-size: 13px;
+  color: var(--eruditor-text-tertiary);
+  margin: 0;
+}
